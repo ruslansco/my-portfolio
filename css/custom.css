@@ -1,0 +1,237 @@
+/* Overrides on top of main.css: typography, buttons, project cards. */
+
+:root {
+  --bg: #151e29;
+  --card: #1a2532;
+  --card-hover: #1e2b3a;
+  --line: rgba(255, 255, 255, 0.07);
+  --text: #e8ecf1;
+  --muted: #9aa5b1;
+  --accent: #52edc7;
+  --accent-ink: #0b1a17;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+/* ---------- Typography ---------- */
+body, input, select, textarea {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+p { color: var(--text); }
+
+h1, h2, h3, h4, h5, h6,
+#header .logo, #menu ul, header p,
+.edu-grid-master h3, .edu-grid-info h4, .edu-grid-info h5,
+.work-grid-info h4, .work-grid-info h5 {
+  font-family: var(--font-head);
+  letter-spacing: -0.01em;
+}
+.edu-grid p, .work-grid-info p, .work-grid-info ul,
+.gallery1 p, .textbox h4, .button1 a {
+  font-family: var(--font-body);
+}
+#skills .work-grid-info p { line-height: 1.9; }
+
+/* ---------- Buttons ---------- */
+input[type="submit"], input[type="reset"], input[type="button"],
+button, .button {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  height: auto;
+  line-height: 1.2;
+  padding: 0.7em 1.15em;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background-color: transparent;
+  color: var(--text) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+input[type="submit"]:hover, input[type="reset"]:hover, input[type="button"]:hover,
+button:hover, .button:hover {
+  background-color: rgba(82, 237, 199, 0.08);
+  border-color: rgba(82, 237, 199, 0.5);
+  color: var(--text) !important;
+}
+button:active, .button:active { transform: translateY(1px); background-color: rgba(82, 237, 199, 0.14); }
+.button:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.button.primary, button.primary, input[type="submit"].primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink) !important;
+}
+.button.primary:hover, button.primary:hover, input[type="submit"].primary:hover {
+  background-color: #7af3d6;
+  border-color: #7af3d6;
+  color: var(--accent-ink) !important;
+}
+.button.primary:active, button.primary:active { background-color: #3fd8b3; }
+.button.big { font-size: 0.9rem; padding: 0.85em 1.4em; }
+.button .fa, .button .fas, .button .fab, .button .icon:before { font-size: 0.95em; }
+.button.icon:before, .button .icon:before { margin-right: 0; }
+
+ul.actions { gap: 0.6rem; }
+ul.actions li { padding: 0; }
+
+/* ---------- Project cards ---------- */
+#projects .posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 1.75rem;
+  margin: 0 0 2em 0;
+  width: 100%;
+}
+#projects .posts article {
+  margin: 0;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+#projects .posts article:before,
+#projects .posts article:after { display: none; }
+#projects .posts article:hover {
+  transform: translateY(-4px);
+  border-color: rgba(82, 237, 199, 0.35);
+  background: var(--card-hover);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+}
+
+#projects .posts article .image {
+  display: block;
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 0;
+  background: #0f161f;
+}
+#projects .posts article .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 0.5s ease;
+}
+#projects .posts article:hover .image img { transform: scale(1.04); }
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.4rem 1.5rem 1.5rem;
+}
+.project-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.project-kind {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.project-status {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.2em 0.65em;
+}
+#projects .posts article h3 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 0 0 0.6rem;
+  color: #fff;
+}
+#projects .posts article p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  margin: 0 0 1.1rem;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+.tech li {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.25em 0.6em;
+  line-height: 1.5;
+  margin: 0;
+}
+
+#projects .posts article ul.actions {
+  margin: auto 0 0;          /* pins the buttons to the bottom of every card */
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.source-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  font-size: 0.78rem;
+  color: var(--muted);
+  padding: 0.7em 0.2em;
+}
+
+/* ---------- Footer ---------- */
+footer.text-light p { color: var(--muted); font-size: 0.85rem; }
+
+/* Featured (full-width) project: wide banner image, text below */
+#projects .posts article.featured { grid-column: 1 / -1; }
+#projects .posts article.featured .image { aspect-ratio: 21 / 9; }
+#projects .posts article.featured .image img { object-position: top center; }
+#projects .posts article.featured .project-body { padding: 1.8rem 2rem 2rem; }
+#projects .posts article.featured h3 { font-size: 1.7rem; }
+#projects .posts article.featured p { max-width: 75ch; }
+#projects .posts article.featured p strong { color: var(--text); font-weight: 600; }
+.project-status.live {
+  color: var(--accent);
+  border-color: rgba(82, 237, 199, 0.4);
+  background: rgba(82, 237, 199, 0.08);
+}
+.project-status.live:before {
+  content: "";
+  display: inline-block;
+  width: 6px; height: 6px;
+  margin-right: 0.45em;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: middle;
+  box-shadow: 0 0 0 3px rgba(82, 237, 199, 0.18);
+}
