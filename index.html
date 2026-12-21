@@ -62,7 +62,7 @@
 
 															<ul class="actions">
 																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="1.5s"><a href="#contact" class="button big">Contact Me</a></li>
-																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="2s"><button href="#" class="button big" disabled>Resume</button></li>
+																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="2s"><a href="Ruslan_Shakirov_Resume.pdf" target="_blank" rel="noopener" class="button big"><span class="icon solid fa-file-pdf"></span>&nbsp; Resume</a></li>
 											
 															</ul>
 									
@@ -166,6 +166,39 @@
 		<div class="strip text-center"><img alt="Activity" src="images/title/title-contact.png"></div>
 		</header>
 	<div class="posts gallery-grid">
+		<article>
+			<a href="images/devdmv/10-scroll-tour.webp" data-lightbox="devdmv-tour" data-title="DevDMV.com: a scroll through the marketing site" class="image"><img class="rounded mx-auto d-block" src="images/devdmv/cover.jpg" alt="DevDMV home page: see your website before you pay"></a>
+			<h3>"DevDMV" - Multi-Tenant SaaS Platform (Live)</h3>
+			<p>A commercial website platform for local service businesses in the DC metro area. A business owner types their name, sees their own website rendered from a professionally designed template in seconds, and subscribes through Stripe. One Django codebase serves every customer site from its own subdomain or domain, with native online booking, a lead inbox, instant email and SMS alerts, an AI support chat, cookie-free visitor counts and a monthly revenue report in the owner's dashboard.</p>
+			<p>Engineering highlights: host-based tenant routing with strict per-tenant data isolation; race-safe booking using row locks that returns a clean 409 with alternative slots instead of double-booking; a DST-safe availability engine; uploaded template ZIPs sanitized against zip-slip and rendered through the same code path for previews and live sites; Redis page caching invalidated per tenant; 1,600+ automated tests and Dockerized deploys via GitHub Actions.</p>
+			<ul class="text-white">
+				<li>Languages: Python, JavaScript, SQL</li>
+				<li>Backend: Django, Django Channels, Celery, REST APIs</li>
+				<li>Frontend: Alpine.js, Tailwind CSS</li>
+				<li>Database &amp; Queues: PostgreSQL, Redis</li>
+				<li>Integrations: Stripe Checkout &amp; webhooks, OpenAI API, Amazon SES</li>
+				<li>DevOps: Docker, Nginx, GitHub Actions, Linux (Oracle Cloud)</li>
+			</ul>
+			<ul class="actions">
+				<li><a href="https://devdmv.com" target="_blank" rel="noopener" class="button">Visit Site</a></li>
+				<li>
+					<a href="#" class="button gallery-button" data-gallery="gallery-devdmv">Screenshots</a>
+					<!-- DevDMV gallery (hidden by default). Dashboard screens show the seeded demo account. -->
+					<div id="gallery-devdmv" class="gallery" style="display: none;">
+					<a href="images/devdmv/02-site-landscaping.jpg" data-lightbox="gallery-devdmv" data-title="Sample customer site: landscaping company"><img src="images/devdmv/02-site-landscaping.jpg" alt="Sample customer site: landscaping company"></a>
+					<a href="images/devdmv/03-site-hvac.jpg" data-lightbox="gallery-devdmv" data-title="Sample customer site: HVAC company"><img src="images/devdmv/03-site-hvac.jpg" alt="Sample customer site: HVAC company"></a>
+					<a href="images/devdmv/04-site-clinic.jpg" data-lightbox="gallery-devdmv" data-title="Sample customer site: family clinic"><img src="images/devdmv/04-site-clinic.jpg" alt="Sample customer site: family clinic"></a>
+					<a href="images/devdmv/05-dashboard.jpg" data-lightbox="gallery-devdmv" data-title="Owner dashboard (demo data)"><img src="images/devdmv/05-dashboard.jpg" alt="Owner dashboard (demo data)"></a>
+					<a href="images/devdmv/06-lead-inbox.jpg" data-lightbox="gallery-devdmv" data-title="Lead inbox (demo data)"><img src="images/devdmv/06-lead-inbox.jpg" alt="Lead inbox (demo data)"></a>
+					<a href="images/devdmv/07-appointments.jpg" data-lightbox="gallery-devdmv" data-title="Appointments booked online (demo data)"><img src="images/devdmv/07-appointments.jpg" alt="Appointments booked online (demo data)"></a>
+					<a href="images/devdmv/08-monthly-report.jpg" data-lightbox="gallery-devdmv" data-title="Monthly revenue report (demo data)"><img src="images/devdmv/08-monthly-report.jpg" alt="Monthly revenue report (demo data)"></a>
+					<a href="images/devdmv/09-features.jpg" data-lightbox="gallery-devdmv" data-title="Product walkthroughs on the marketing site"><img src="images/devdmv/09-features.jpg" alt="Product walkthroughs on the marketing site"></a>
+					<a href="images/devdmv/01-home.jpg" data-lightbox="gallery-devdmv" data-title="Marketing site: see your website before you pay"><img src="images/devdmv/01-home.jpg" alt="Marketing site: see your website before you pay"></a>
+					</div>
+				</li>
+				<li><button class="button" disabled>Closed Source</button></li>
+			</ul>
+		</article>
 		<article>
 			<a href="images/p-1.jpg" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p-1.jpg" alt=""></a>
 			<h3>"LA.KG" - AI-Enhanced News Platform</h3>
@@ -373,6 +406,12 @@
 					<a href="#contact" class="nav-link text-white">
 					  <svg class="bi me-2" width="16" height="16"></svg>
 					  Contact Me
+					</a>
+				  </li>
+				  <li>
+					<a href="Ruslan_Shakirov_Resume.pdf" target="_blank" rel="noopener" class="nav-link text-white">
+					  <svg class="bi me-2" width="16" height="16"></svg>
+					  Resume (PDF)
 					</a>
 				  </li>
 
