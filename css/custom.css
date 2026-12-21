@@ -11,7 +11,6 @@
   --accent-ink: #0b1a17;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
 /* ---------- Typography ---------- */
@@ -133,36 +132,10 @@ ul.actions li { padding: 0; }
   flex: 1;
   padding: 1.4rem 1.5rem 1.5rem;
 }
-.project-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-bottom: 0.6rem;
-}
-.project-kind {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-.project-status {
-  white-space: nowrap;
-  flex-shrink: 0;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.2em 0.65em;
-}
 #projects .posts article h3 {
   font-size: 1.35rem;
   line-height: 1.25;
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.7rem;
   color: #fff;
 }
 #projects .posts article p {
@@ -181,8 +154,9 @@ ul.actions li { padding: 0; }
   list-style: none;
 }
 .tech li {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
   color: var(--text);
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--line);
@@ -220,18 +194,10 @@ footer.text-light p { color: var(--muted); font-size: 0.85rem; }
 #projects .posts article.featured h3 { font-size: 1.7rem; }
 #projects .posts article.featured p { max-width: 75ch; }
 #projects .posts article.featured p strong { color: var(--text); font-weight: 600; }
-.project-status.live {
-  color: var(--accent);
-  border-color: rgba(82, 237, 199, 0.4);
-  background: rgba(82, 237, 199, 0.08);
-}
-.project-status.live:before {
-  content: "";
-  display: inline-block;
-  width: 6px; height: 6px;
-  margin-right: 0.45em;
-  border-radius: 50%;
-  background: var(--accent);
-  vertical-align: middle;
-  box-shadow: 0 0 0 3px rgba(82, 237, 199, 0.18);
+#projects .posts article h3 .retired {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--muted);
 }
