@@ -9,13 +9,14 @@
   --muted: #9aa5b1;
   --accent: #52edc7;
   --accent-ink: #0b1a17;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "Zilla Slab", Georgia, serif;
 }
 
 /* ---------- Typography ---------- */
 body, input, select, textarea {
   font-family: var(--font-body);
+  font-size: 14pt;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -26,7 +27,8 @@ h1, h2, h3, h4, h5, h6,
 .edu-grid-master h3, .edu-grid-info h4, .edu-grid-info h5,
 .work-grid-info h4, .work-grid-info h5 {
   font-family: var(--font-head);
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 .edu-grid p, .work-grid-info p, .work-grid-info ul,
 .gallery1 p, .textbox h4, .button1 a {
@@ -39,8 +41,8 @@ input[type="submit"], input[type="reset"], input[type="button"],
 button, .button {
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.8rem;
-  letter-spacing: 0.02em;
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
   text-transform: none;
   height: auto;
   line-height: 1.2;
@@ -78,7 +80,7 @@ button:active, .button:active { transform: translateY(1px); background-color: rg
 .button .fa, .button .fas, .button .fab, .button .icon:before { font-size: 0.95em; }
 .button.icon:before, .button .icon:before { margin-right: 0; }
 
-ul.actions { gap: 0.6rem; }
+ul.actions { gap: 0.6rem; margin-left: 0; }  /* main.css's -1em offset assumed per-item padding */
 ul.actions li { padding: 0; }
 
 /* ---------- Project cards ---------- */
@@ -133,15 +135,15 @@ ul.actions li { padding: 0; }
   padding: 1.4rem 1.5rem 1.5rem;
 }
 #projects .posts article h3 {
-  font-size: 1.35rem;
+  font-size: 1.45rem;
   line-height: 1.25;
   margin: 0 0 0.7rem;
   color: #fff;
 }
 #projects .posts article p {
   color: var(--muted);
-  font-size: 0.92rem;
-  line-height: 1.65;
+  font-size: 1rem;
+  line-height: 1.6;
   margin: 0 0 1.1rem;
 }
 
@@ -155,7 +157,7 @@ ul.actions li { padding: 0; }
 }
 .tech li {
   font-family: var(--font-body);
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 500;
   color: var(--text);
   background: rgba(255, 255, 255, 0.05);
@@ -184,14 +186,14 @@ ul.actions li { padding: 0; }
 }
 
 /* ---------- Footer ---------- */
-footer.text-light p { color: var(--muted); font-size: 0.85rem; }
+footer.text-light p { color: var(--muted); font-size: 0.95rem; }
 
 /* Featured (full-width) project: wide banner image, text below */
 #projects .posts article.featured { grid-column: 1 / -1; }
 #projects .posts article.featured .image { aspect-ratio: 21 / 9; }
 #projects .posts article.featured .image img { object-position: top center; }
 #projects .posts article.featured .project-body { padding: 1.8rem 2rem 2rem; }
-#projects .posts article.featured h3 { font-size: 1.7rem; }
+#projects .posts article.featured h3 { font-size: 1.85rem; }
 #projects .posts article.featured p { max-width: 75ch; }
 #projects .posts article.featured p strong { color: var(--text); font-weight: 600; }
 #projects .posts article h3 .retired {
@@ -200,4 +202,15 @@ footer.text-light p { color: var(--muted); font-size: 0.85rem; }
   font-weight: 400;
   letter-spacing: 0;
   color: var(--muted);
+}
+
+/* Source Sans runs small next to Inter; keep main.css's breakpoints, one step larger. */
+@media screen and (max-width: 1680px) { body, input, select, textarea { font-size: 12pt; } }
+@media screen and (max-width: 1280px) { body, input, select, textarea { font-size: 11.5pt; } }
+@media screen and (max-width: 360px)  { body, input, select, textarea { font-size: 10.5pt; } }
+
+/* main.css still names Roboto Slab here; it is no longer loaded. */
+#flip div, #flip > div > div, #flip div:first-child div,
+section.special, article.special, .active-tab {
+  font-family: var(--font-head);
 }
