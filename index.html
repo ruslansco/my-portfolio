@@ -14,7 +14,11 @@
 		 <!-- Lightbox CSS -->
 		 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.css">
 		<!-- Static CSS -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
 		<link rel="stylesheet" type="text/css" href="css/main.css" />
+		<link rel="stylesheet" type="text/css" href="css/custom.css" />
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-NFVJSTYE3Q"></script>
 		<script>
@@ -62,7 +66,7 @@
 
 															<ul class="actions">
 																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="1.5s"><a href="#contact" class="button big">Contact Me</a></li>
-																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="2s"><a href="Ruslan_Shakirov_Resume.pdf" target="_blank" rel="noopener" class="button big"><span class="icon solid fa-file-pdf"></span>&nbsp; Resume</a></li>
+																<li class="wow fadeInRight" data-wow-duration="2s" data-wow-delay="2s"><a href="Ruslan_Shakirov_Resume.pdf" target="_blank" rel="noopener" class="button big"><span class="fas fa-file-pdf" aria-hidden="true"></span> Resume</a></li>
 											
 															</ul>
 									
@@ -166,23 +170,17 @@
 		<div class="strip text-center"><img alt="Activity" src="images/title/title-contact.png"></div>
 		</header>
 	<div class="posts gallery-grid">
-		<article>
-			<a href="images/devdmv/10-scroll-tour.webp" data-lightbox="devdmv-tour" data-title="DevDMV.com: a scroll through the marketing site" class="image"><img class="rounded mx-auto d-block" src="images/devdmv/cover.jpg" alt="DevDMV home page: see your website before you pay"></a>
-			<h3>"DevDMV" - Multi-Tenant SaaS Platform (Live)</h3>
-			<p>A commercial website platform for local service businesses in the DC metro area. A business owner types their name, sees their own website rendered from a professionally designed template in seconds, and subscribes through Stripe. One Django codebase serves every customer site from its own subdomain or domain, with native online booking, a lead inbox, instant email and SMS alerts, an AI support chat, cookie-free visitor counts and a monthly revenue report in the owner's dashboard.</p>
-			<p>Engineering highlights: host-based tenant routing with strict per-tenant data isolation; race-safe booking using row locks that returns a clean 409 with alternative slots instead of double-booking; a DST-safe availability engine; uploaded template ZIPs sanitized against zip-slip and rendered through the same code path for previews and live sites; Redis page caching invalidated per tenant; 1,600+ automated tests and Dockerized deploys via GitHub Actions.</p>
-			<ul class="text-white">
-				<li>Languages: Python, JavaScript, SQL</li>
-				<li>Backend: Django, Django Channels, Celery, REST APIs</li>
-				<li>Frontend: Alpine.js, Tailwind CSS</li>
-				<li>Database &amp; Queues: PostgreSQL, Redis</li>
-				<li>Integrations: Stripe Checkout &amp; webhooks, OpenAI API, Amazon SES</li>
-				<li>DevOps: Docker, Nginx, GitHub Actions, Linux (Oracle Cloud)</li>
-			</ul>
-			<ul class="actions">
-				<li><a href="https://devdmv.com" target="_blank" rel="noopener" class="button">Visit Site</a></li>
-				<li>
-					<a href="#" class="button gallery-button" data-gallery="gallery-devdmv">Screenshots</a>
+		<article class="featured">
+			<a href="images/devdmv/10-scroll-tour.webp" data-lightbox="devdmv-tour" data-title="DevDMV.com: a scroll through the marketing site" class="image"><img src="images/devdmv/cover.jpg" alt="DevDMV home page: see your website before you pay" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">Multi-tenant SaaS platform</span><span class="project-status live">Live</span></div>
+				<h3>DevDMV</h3>
+				<p>A commercial website platform for local service businesses in the DC metro area. A business owner types their name, sees their own website rendered from a professionally designed template in seconds, and subscribes through Stripe. One Django codebase serves every customer site from its own subdomain or domain, with native online booking, a lead inbox, instant email and SMS alerts, an AI support chat, cookie-free visitor counts and a monthly revenue report in the owner's dashboard.</p>
+				<p><strong>Engineering highlights:</strong> host-based tenant routing with strict per-tenant data isolation; race-safe booking using row locks that returns a clean 409 with alternative slots instead of double-booking; a DST-safe availability engine; uploaded template ZIPs sanitized against zip-slip and rendered through the same code path for previews and live sites; Redis page caching invalidated per tenant; 1,600+ automated tests and Dockerized deploys via GitHub Actions.</p>
+				<ul class="tech" aria-label="Technologies"><li>Python</li><li>JavaScript</li><li>SQL</li><li>Django</li><li>Django Channels</li><li>Celery</li><li>REST APIs</li><li>Alpine.js</li><li>Tailwind CSS</li><li>PostgreSQL</li><li>Redis</li><li>Stripe</li><li>OpenAI API</li><li>Amazon SES</li><li>Docker</li><li>Nginx</li><li>GitHub Actions</li><li>Linux (Oracle Cloud)</li></ul>
+				<ul class="actions">
+				<li><a href="https://devdmv.com" target="_blank" rel="noopener" class="button primary"><span class="fas fa-arrow-up-right-from-square fa-external-link-alt" aria-hidden="true"></span> Visit site</a></li>
+				<li><a href="#" class="button gallery-button" data-gallery="gallery-devdmv"><span class="far fa-images" aria-hidden="true"></span> Screenshots</a>
 					<!-- DevDMV gallery (hidden by default). Dashboard screens show the seeded demo account. -->
 					<div id="gallery-devdmv" class="gallery" style="display: none;">
 					<a href="images/devdmv/02-site-landscaping.jpg" data-lightbox="gallery-devdmv" data-title="Sample customer site: landscaping company"><img src="images/devdmv/02-site-landscaping.jpg" alt="Sample customer site: landscaping company"></a>
@@ -196,74 +194,64 @@
 					<a href="images/devdmv/01-home.jpg" data-lightbox="gallery-devdmv" data-title="Marketing site: see your website before you pay"><img src="images/devdmv/01-home.jpg" alt="Marketing site: see your website before you pay"></a>
 					</div>
 				</li>
-				<li><button class="button" disabled>Closed Source</button></li>
-			</ul>
+				<li><span class="source-note"><span class="fas fa-lock" aria-hidden="true"></span> Closed source</span></li>
+				</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p-1.jpg" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p-1.jpg" alt=""></a>
-			<h3>"LA.KG" - AI-Enhanced News Platform</h3>
-			<p>A cutting-edge news platform bringing you real-time updates on events in Kyrgyzstan and around the globe. Powered by OpenAI API, WordPress CMS, and React with Tailwind CSS for a seamless frontend experience.</p>
-			<ul class="text-white">
-				<li>Languages: PHP, Python, JavaScript</li>
-				<li>Frameworks: React, TailwindCSS, Wordpress</li>
-				<li>Database: MySQL</li>
-				<li>Modules OpenAI, BS4</li>
+			<a href="images/p-1.jpg" data-lightbox="image-preview" class="image" data-title="LA.KG"><img src="images/p-1.jpg" alt="LA.KG preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">News platform</span></div>
+				<h3>LA.KG</h3>
+				<p>An AI-enhanced news platform with real-time coverage of Kyrgyzstan and the world. OpenAI-powered processing on a WordPress CMS, with a React and Tailwind CSS frontend.</p>
+				<ul class="tech" aria-label="Technologies"><li>PHP</li><li>Python</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>WordPress</li><li>MySQL</li><li>OpenAI</li><li>BS4</li></ul>
+				<ul class="actions">
+				<li><a href="https://la.kg" target="_blank" rel="noopener" class="button primary"><span class="fas fa-arrow-up-right-from-square fa-external-link-alt" aria-hidden="true"></span> Live site</a></li>
+				<li><span class="source-note"><span class="fas fa-lock" aria-hidden="true"></span> Closed source</span></li>
 				</ul>
-			<ul class="actions">
-				<li><a href="https://la.kg" target="_blank" class="button">View</a></li>
-				<li><button class="button" disabled>Closed Source</button></li>
-			</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p2.png" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p2.png" alt=""></a>
-			<h3>"StarWars Explorer" - React App</h3>
-			<p>A React + TypeScript application that showcases characters, film appearances, species, and planets from the StarWars universe. Powered by Material UI for a sleek frontend experience and integrated with the SWAPI API for comprehensive data access. Discover the vast world of StarWars like never before.</p>
-			<ul class="text-white">
-				<li>Language: JavaScript</li>
-				<li>Framework: React with TypeScript</li>
-				<li>API: SWAPI API</li>
+			<a href="images/p2.png" data-lightbox="image-preview" class="image" data-title="StarWars Explorer"><img src="images/p2.png" alt="StarWars Explorer preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">React app</span></div>
+				<h3>StarWars Explorer</h3>
+				<p>A React + TypeScript app for browsing Star Wars characters, film appearances, species and planets. Built with Material UI on top of the SWAPI API.</p>
+				<ul class="tech" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Material UI</li><li>SWAPI</li></ul>
+				<ul class="actions">
+				<li><a href="https://github.com/ruslansco/starwars-react" target="_blank" rel="noopener" class="button primary"><span class="fab fa-github" aria-hidden="true"></span> Source code</a></li>
 				</ul>
-			<ul class="actions">
-				<li><a href="https://github.com/ruslansco/starwars-react" target="blank" class="button">Source Code</a></li>
-			</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p1.webp" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p1.webp" alt=""></a>
-			<h3>"YoutubeMedia" - Desktop App</h3>
-			<p>A lightweight GUI app written in Python for easily downloading YouTube videos with various resolutions. Seamlessly save your favorite videos to local storage with just a few clicks, enjoying offline viewing on your terms.</p>
-			<ul class="text-white">
-				<li>Language: Python</li>
-				<li>Modules: Pytube, Tkinter</li>
-				</ul>
-			<ul class="actions">
-				<li>
-					<a href="#" class="button gallery-button"  data-gallery="gallery1">View</a>
-				  <!-- Gallery 1 (hidden by default) -->
-				<div id="gallery1" class="gallery" style="display: none;">
+			<a href="images/p1.webp" data-lightbox="image-preview" class="image" data-title="YoutubeMedia"><img src="images/p1.webp" alt="YoutubeMedia preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">Desktop app</span></div>
+				<h3>YoutubeMedia</h3>
+				<p>A lightweight Python GUI for downloading YouTube videos in the resolution you choose, saved straight to local storage for offline viewing.</p>
+				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Pytube</li><li>Tkinter</li></ul>
+				<ul class="actions">
+				<li><a href="#" class="button primary gallery-button" data-gallery="gallery1"><span class="far fa-images" aria-hidden="true"></span> Screenshots</a>
+					<div id="gallery1" class="gallery" style="display: none;">
 					<a href="images/gallery/p1-2.png" data-lightbox="gallery1"><img src="images/gallery/p1-5.png" alt="Image 1-1"></a>
 					<a href="images/gallery/p1-3.png" data-lightbox="gallery1"><img src="images/gallery/p1-5.png" alt="Image 1-2"></a>
 					<a href="images/gallery/p1-4.png" data-lightbox="gallery1"><img src="images/gallery/p1-5.png" alt="Image 1-3"></a>
 					<a href="images/gallery/p1-5.png" data-lightbox="gallery1"><img src="images/gallery/p1-5.png" alt="Image 1-4"></a>
 				</div>
 				</li>
-				<li><a href="https://github.com/ruslansco/YoutubeMedia" class="button" target="blank">Source Code</a></li>
-			</ul>
+				<li><a href="https://github.com/ruslansco/YoutubeMedia" target="_blank" rel="noopener" class="button"><span class="fab fa-github" aria-hidden="true"></span> Source code</a></li>
+				</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p4.jpg" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p4.jpg" alt=""></a>
-			<h3>"AutoInfo" - Android App (Retired)</h3>
-			<p>Androind app provides users with the ability to search for vehicles within a specified radius and easily post their own vehicles for sale at a desired location. 
-				Enhancing user interactions, AutoInfo incorporates a messaging feature, enabling seamless communication between buyers and sellers. 
-				Experience the convenience of connecting with potential buyers or sellers and simplify the process of buying or selling vehicles, all within this personalized Android app.</p>
-			<ul class="text-white">
-				<li>Language: Java</li>
-				<li>Database: Firebase</li>
-				<li>Tools: Android Studio</li>
-				</ul>
-			<ul class="actions">
-				<li>
-					<a class="button gallery-button" data-gallery="gallery4">View</a>
-					<!-- Gallery 4 (hidden by default) -->
+			<a href="images/p4.jpg" data-lightbox="image-preview" class="image" data-title="AutoInfo"><img src="images/p4.jpg" alt="AutoInfo preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">Android app</span><span class="project-status">Retired</span></div>
+				<h3>AutoInfo</h3>
+				<p>Search for vehicles within a chosen radius, post your own for sale at a set location, and message buyers and sellers directly in the app.</p>
+				<ul class="tech" aria-label="Technologies"><li>Java</li><li>Firebase</li><li>Android Studio</li></ul>
+				<ul class="actions">
+				<li><a href="#" class="button primary gallery-button" data-gallery="gallery4"><span class="far fa-images" aria-hidden="true"></span> Screenshots</a>
 					<div id="gallery4" class="gallery" style="display: none;">
 					<a href="images/gallery/autoinfo_1.png" data-lightbox="gallery4"><img src="images/gallery/autoinfo_1.png" alt="Image 4-1"></a>
 					<a href="images/gallery/autoinfo_2.png" data-lightbox="gallery4"><img src="images/gallery/autoinfo_2.png" alt="Image 4-2"></a>
@@ -271,56 +259,42 @@
 					<a href="images/gallery/autoinfo_4.png" data-lightbox="gallery4"><img src="images/gallery/autoinfo_4.png" alt="Image 4-4"></a>
 					</div>
 				</li>
-				<li><a href="#" class="button">Source Code</a></li>
-			</ul>
+				</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p2.jpg" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p2.jpg" alt=""></a>
-			<h3>"Tech-News Bot" - Telegram Bot (Retired)</h3>
-			<p>Telegram Bot developed using Python Flask. This bot brings you the latest tech news in real-time by automatically scraping articles from popular tech websites and blogs. 
-				With just one click, users can browse tech news from various sources conveniently in one place. Each source displays the ten latest tech articles, seamlessly rendered in the user-friendly Instant-View browser for a smooth reading experience. 
-				Stay informed and up-to-date with the tech world through this personalized Telegram Bot project.</p>
-				<ul class="text-white">
-					<li>Languages: Python</li>
-					<li>Framework: Flask</li>
-					<li>API: Telegram API</li>
-					</ul>
-			<ul class="actions">
-				<li>
-					<a href="#" class="button gallery-button"  data-gallery="gallery3">View</a>
-					<!-- Gallery 3 (hidden by default) -->
+			<a href="images/p2.jpg" data-lightbox="image-preview" class="image" data-title="Tech-News Bot"><img src="images/p2.jpg" alt="Tech-News Bot preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">Telegram bot</span><span class="project-status">Retired</span></div>
+				<h3>Tech-News Bot</h3>
+				<p>A Flask-based Telegram bot that scrapes popular tech sites in real time and serves the ten latest articles per source in Telegram's Instant View.</p>
+				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Flask</li><li>Telegram API</li></ul>
+				<ul class="actions">
+				<li><a href="#" class="button primary gallery-button" data-gallery="gallery3"><span class="far fa-play-circle" aria-hidden="true"></span> Watch demo</a>
 					<div id="gallery3" class="gallery" style="display: none;">
 					<a href="images/gallery/p2-1.gif" data-lightbox="gallery3"><img src="images/gallery/p2-1.gif" alt="Image 2-1"></a>
 					</div>
 				</li>
-				<li><a href="#" class="button">Source Code</a></li>
-			</ul>
+				</ul>
+			</div>
 		</article>
 		<article>
-			<a href="images/p3.jpg" data-lightbox="image-preview" class="image"><img class="rounded mx-auto d-block" src="images/p3.jpg" alt=""></a>
-			
-			<h3>"OS Tech Tools" - Desktop App</h3>
-			<p>Lightweight GUI app developed for Windows OS using Python. 
-				This application serves as a versatile toolkit, importing and launching portable apps for troubleshooting the OS, removing viruses and malware, and performing data backup and recovery. 
-				Experience the convenience and efficiency of this personal project, designed to enhance your Windows computing experience.
-			</p>
-			<ul class="text-white">
-				<li>Language: Python</li>
-				<li>Modules: Tkinter </li>
-				<li>Tools: Google Drive</li>
-				</ul>
-			<ul class="actions">
-				<li>
-				<a href="#" class="button gallery-button" data-gallery="gallery2">View</a>
-						<!-- Gallery 2 (hidden by default) -->
-						<div id="gallery2" class="gallery" style="display: none;">
+			<a href="images/p3.jpg" data-lightbox="image-preview" class="image" data-title="OS Tech Tools"><img src="images/p3.jpg" alt="OS Tech Tools preview" loading="lazy"></a>
+			<div class="project-body">
+				<div class="project-meta"><span class="project-kind">Windows app</span></div>
+				<h3>OS Tech Tools</h3>
+				<p>A Python toolkit for Windows that imports and launches portable apps for OS troubleshooting, virus and malware removal, and data backup and recovery.</p>
+				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>Google Drive</li></ul>
+				<ul class="actions">
+				<li><a href="#" class="button primary gallery-button" data-gallery="gallery2"><span class="far fa-play-circle" aria-hidden="true"></span> Watch demo</a>
+					<div id="gallery2" class="gallery" style="display: none;">
 						<a href="images/gallery/p3-1.gif" data-lightbox="gallery2"><img src="images/gallery/p3-1.gif" alt="Image 3-1"></a>
 					</div>
 				</li>
-				<li><button class="button" disabled>Closed Source</button></li>
-			</ul>
+				<li><span class="source-note"><span class="fas fa-lock" aria-hidden="true"></span> Closed source</span></li>
+				</ul>
+			</div>
 		</article>
-
 	</div>
 </section>
 <!--CONTACT-->
