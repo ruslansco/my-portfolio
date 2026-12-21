@@ -16,7 +16,7 @@
 		<!-- Static CSS -->
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 		<link rel="stylesheet" type="text/css" href="css/main.css" />
 		<link rel="stylesheet" type="text/css" href="css/custom.css" />
 		<!-- Google tag (gtag.js) -->
@@ -173,7 +173,6 @@
 		<article class="featured">
 			<a href="images/devdmv/10-scroll-tour.webp" data-lightbox="devdmv-tour" data-title="DevDMV.com: a scroll through the marketing site" class="image"><img src="images/devdmv/cover.jpg" alt="DevDMV home page: see your website before you pay" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">Multi-tenant SaaS platform</span><span class="project-status live">Live</span></div>
 				<h3>DevDMV</h3>
 				<p>A commercial website platform for local service businesses in the DC metro area. A business owner types their name, sees their own website rendered from a professionally designed template in seconds, and subscribes through Stripe. One Django codebase serves every customer site from its own subdomain or domain, with native online booking, a lead inbox, instant email and SMS alerts, an AI support chat, cookie-free visitor counts and a monthly revenue report in the owner's dashboard.</p>
 				<p><strong>Engineering highlights:</strong> host-based tenant routing with strict per-tenant data isolation; race-safe booking using row locks that returns a clean 409 with alternative slots instead of double-booking; a DST-safe availability engine; uploaded template ZIPs sanitized against zip-slip and rendered through the same code path for previews and live sites; Redis page caching invalidated per tenant; 1,600+ automated tests and Dockerized deploys via GitHub Actions.</p>
@@ -201,7 +200,6 @@
 		<article>
 			<a href="images/p-1.jpg" data-lightbox="image-preview" class="image" data-title="LA.KG"><img src="images/p-1.jpg" alt="LA.KG preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">News platform</span></div>
 				<h3>LA.KG</h3>
 				<p>An AI-enhanced news platform with real-time coverage of Kyrgyzstan and the world. OpenAI-powered processing on a WordPress CMS, with a React and Tailwind CSS frontend.</p>
 				<ul class="tech" aria-label="Technologies"><li>PHP</li><li>Python</li><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>WordPress</li><li>MySQL</li><li>OpenAI</li><li>BS4</li></ul>
@@ -214,7 +212,6 @@
 		<article>
 			<a href="images/p2.png" data-lightbox="image-preview" class="image" data-title="StarWars Explorer"><img src="images/p2.png" alt="StarWars Explorer preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">React app</span></div>
 				<h3>StarWars Explorer</h3>
 				<p>A React + TypeScript app for browsing Star Wars characters, film appearances, species and planets. Built with Material UI on top of the SWAPI API.</p>
 				<ul class="tech" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Material UI</li><li>SWAPI</li></ul>
@@ -226,7 +223,6 @@
 		<article>
 			<a href="images/p1.webp" data-lightbox="image-preview" class="image" data-title="YoutubeMedia"><img src="images/p1.webp" alt="YoutubeMedia preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">Desktop app</span></div>
 				<h3>YoutubeMedia</h3>
 				<p>A lightweight Python GUI for downloading YouTube videos in the resolution you choose, saved straight to local storage for offline viewing.</p>
 				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Pytube</li><li>Tkinter</li></ul>
@@ -246,8 +242,7 @@
 		<article>
 			<a href="images/p4.jpg" data-lightbox="image-preview" class="image" data-title="AutoInfo"><img src="images/p4.jpg" alt="AutoInfo preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">Android app</span><span class="project-status">Retired</span></div>
-				<h3>AutoInfo</h3>
+				<h3>AutoInfo <span class="retired">(retired)</span></h3>
 				<p>Search for vehicles within a chosen radius, post your own for sale at a set location, and message buyers and sellers directly in the app.</p>
 				<ul class="tech" aria-label="Technologies"><li>Java</li><li>Firebase</li><li>Android Studio</li></ul>
 				<ul class="actions">
@@ -265,8 +260,7 @@
 		<article>
 			<a href="images/p2.jpg" data-lightbox="image-preview" class="image" data-title="Tech-News Bot"><img src="images/p2.jpg" alt="Tech-News Bot preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">Telegram bot</span><span class="project-status">Retired</span></div>
-				<h3>Tech-News Bot</h3>
+				<h3>Tech-News Bot <span class="retired">(retired)</span></h3>
 				<p>A Flask-based Telegram bot that scrapes popular tech sites in real time and serves the ten latest articles per source in Telegram's Instant View.</p>
 				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Flask</li><li>Telegram API</li></ul>
 				<ul class="actions">
@@ -281,7 +275,6 @@
 		<article>
 			<a href="images/p3.jpg" data-lightbox="image-preview" class="image" data-title="OS Tech Tools"><img src="images/p3.jpg" alt="OS Tech Tools preview" loading="lazy"></a>
 			<div class="project-body">
-				<div class="project-meta"><span class="project-kind">Windows app</span></div>
 				<h3>OS Tech Tools</h3>
 				<p>A Python toolkit for Windows that imports and launches portable apps for OS troubleshooting, virus and malware removal, and data backup and recovery.</p>
 				<ul class="tech" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>Google Drive</li></ul>
